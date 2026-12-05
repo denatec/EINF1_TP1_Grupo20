@@ -199,9 +199,7 @@ int main()
             getchar();
             getchar();
         } else if(escolha == 'S' || escolha == 's')
-    {
-        printf("\nOperacao cancelada!\n");
-    }
+            printf("\nOperacao cancelada!\n");
          else
         {
                     printf("================================================\n");
@@ -215,7 +213,6 @@ int main()
             printf("Sistema a encerrar....");
             break;
     }
-    system("cls");
 }while(op != 5);
 
     jogo = limparLista(jogo);
