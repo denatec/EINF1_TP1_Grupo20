@@ -1,5 +1,10 @@
 # 🎮 Jogo do Bum
 
+## Grupo nº 20: Integrantes:
+- Cesário Capingala
+- Denadi Houenagnon
+- Geraldo Fumanhi
+
 ## 📌 Sobre o projeto
 
 O **Jogo do Bum** é um jogo desenvolvido na linguagem de programação C, baseado na lógica do conhecido jogo de eliminação em círculo.
